@@ -9,7 +9,7 @@
 // ====== SETTINGS: change these ======
 const CALENDLY_URL = 'https://calendly.com/harmanmzar/30min'; // your Calendly event link
 const INSTAGRAM_URL = 'https://instagram.com/propelyo.group';        // your Propelyo Instagram
-const FORMSPREE_ID = '';  // e.g. 'xyzabcd' from formspree.io/f/xyzabcd — leads are emailed to you and kept in Formspree
+const FORMSPREE_ID = 'xwlbbpjl';  // e.g. 'xyzabcd' from formspree.io/f/xyzabcd — leads are emailed to you and kept in Formspree
 // =====================================
 
 // ok:false = not a fit for a call. Edit the wording or thresholds here.
