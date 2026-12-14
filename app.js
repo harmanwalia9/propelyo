@@ -7,7 +7,7 @@
 ------------------------------------------------------------------- */
 
 // ====== SETTINGS: change these ======
-const CALENDLY_URL = 'https://calendly.com/harmanmzar/30min'; // your Calendly event link
+const CALENDLY_URL = 'https://calendly.com/harmanmzar/45'; // your Calendly event link
 const INSTAGRAM_URL = 'https://instagram.com/propelyo.group';        // your Propelyo Instagram
 const FORMSPREE_ID = 'xwlbbpjl';  // e.g. 'xyzabcd' from formspree.io/f/xyzabcd — leads are emailed to you and kept in Formspree
 // =====================================
@@ -85,7 +85,7 @@ function render() {
   } else if (qualified()) {
     app.innerHTML = header('Book your call', false) + `
       <p class="q" style="margin-bottom:8px">Good news, ${esc(first())}. Pick a time.</p>
-      <p class="sub">A 30-minute call. Your details are filled in already.</p>
+      <p class="sub">Your details are filled in already.</p>
       <div id="cal" class="cal"></div>`;
     loadCalendly();
   } else {
