@@ -7,7 +7,7 @@
 ------------------------------------------------------------------- */
 
 // ====== SETTINGS: change these ======
-const CALENDLY_URL = 'https://calendly.com/YOUR-LINK/30min'; // your Calendly event link
+const CALENDLY_URL = 'https://calendly.com/harmanmzar/30min'; // your Calendly event link
 const INSTAGRAM_URL = 'https://instagram.com/propelyo';        // your Propelyo Instagram
 const FORMSPREE_ID = '';  // e.g. 'xyzabcd' from formspree.io/f/xyzabcd — leads are emailed to you and kept in Formspree
 // =====================================
