@@ -8,7 +8,7 @@
 
 // ====== SETTINGS: change these ======
 const CALENDLY_URL = 'https://calendly.com/harmanmzar/30min'; // your Calendly event link
-const INSTAGRAM_URL = 'https://instagram.com/propelyo';        // your Propelyo Instagram
+const INSTAGRAM_URL = 'https://instagram.com/propelyo.group';        // your Propelyo Instagram
 const FORMSPREE_ID = '';  // e.g. 'xyzabcd' from formspree.io/f/xyzabcd — leads are emailed to you and kept in Formspree
 // =====================================
 
@@ -128,7 +128,7 @@ function loadCalendly() {
     parentElement: box,
     prefill: {
       name: S.name, email: S.email,
-      customAnswers: { a1: S.phone, a2: Object.values(S.answers).join(' · ') }
+      customAnswers: { a1: `Mobile: ${S.phone}\nInstagram: ${S.ig || '-'}\nSells: ${S.answers.offer}\nMonthly revenue: ${S.answers.revenue}\nClients come from: ${S.answers.source}\nCould start: ${S.answers.timing}` }
     }
   });
   if (window.Calendly) return init();
