@@ -1,0 +1,53 @@
+@font-face{font-family:'Aeonik';src:url(fonts/Aeonik-Light.woff2) format('woff2');font-weight:300;font-display:swap}
+@font-face{font-family:'Aeonik';src:url(fonts/Aeonik-Regular.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Aeonik';src:url(fonts/Aeonik-Medium.woff2) format('woff2');font-weight:500;font-display:swap}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#F3F4F1}
+a{color:inherit;text-decoration:none}
+a:hover{opacity:.85}
+img{max-width:100%}
+
+/* Application card */
+.app-top{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#A9B3AE;min-height:38px}
+.link{background:none;border:none;color:#A9B3AE;font:inherit;cursor:pointer;padding:10px 0}
+.link:hover{color:#F3F4F1}
+.bar{margin-top:6px;height:3px;background:rgba(243,244,241,.1);border-radius:3px;overflow:hidden}
+.bar div{height:100%;background:#7BC596;transition:width .4s ease}
+.q{margin:36px 0 24px;font-size:26px;font-weight:500;letter-spacing:-.015em;line-height:1.25}
+.sub{margin:0 0 24px;font-size:15px;line-height:1.6;color:#A9B3AE}
+.opts{display:flex;flex-direction:column;gap:10px}
+.opt{width:100%;min-height:58px;padding:0 20px;border-radius:14px;font:inherit;font-size:16px;text-align:left;display:flex;justify-content:space-between;align-items:center;gap:16px;cursor:pointer;color:#F3F4F1;background:rgba(243,244,241,.04);border:1px solid rgba(243,244,241,.14);transition:border-color .15s,background .15s}
+.opt span{opacity:.5}
+.opt:hover{border-color:#7BC596}
+.opt.on{background:rgba(123,197,150,.14);border-color:#7BC596}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.fields label{display:flex;flex-direction:column;gap:8px;font-size:13px;color:#A9B3AE}
+.fields input{height:50px;padding:0 16px;border-radius:12px;border:1px solid rgba(243,244,241,.16);background:rgba(243,244,241,.04);color:#F3F4F1;font:inherit;font-size:16px}
+.fields input::placeholder{color:#7C8681}
+.fields input:focus{outline:none;border-color:#7BC596}
+.err{grid-column:1/-1;margin:2px 0 0;font-size:14px;color:#F0B08A}
+.btn-light{grid-column:1/-1;margin-top:12px;height:56px;border-radius:999px;border:none;background:#F3F4F1;color:#111412;font:inherit;font-size:16px;font-weight:500;cursor:pointer}
+.btn-light:disabled{opacity:.6}
+.btn-ghost{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 24px;border-radius:999px;border:1px solid rgba(243,244,241,.3);font-size:15px;font-weight:500;margin-top:8px}
+.end{margin:auto 0;padding:40px 0}
+.big{margin:0 0 18px;font-size:40px;font-weight:300;letter-spacing:-.03em;line-height:1.05}
+.cal{min-height:680px;border-radius:16px;overflow:hidden;margin:0 -12px}
+
+/* FAQ */
+.faq{border-bottom:1px solid #DADDD8}
+.faq summary{list-style:none;padding:26px 0;display:flex;justify-content:space-between;align-items:center;gap:24px;font-size:19px;font-weight:500;color:#111412;cursor:pointer}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:hover{color:#2F7A4F}
+.faq summary span{font-size:26px;font-weight:300;color:#5E6661;transition:transform .25s ease;flex:none}
+.faq[open] summary span{transform:rotate(45deg)}
+.faq p{margin:0;padding:0 48px 28px 0;font-size:16px;line-height:1.6;color:#4F5853}
+
+/* Phones */
+@media (max-width:640px){
+  header nav{display:none !important}
+  #apply-card{padding:28px 20px !important;min-height:0 !important}
+  .fields{grid-template-columns:1fr}
+  .q{font-size:22px}
+}
