@@ -124,7 +124,7 @@ function loadCalendly() {
     return;
   }
   const init = () => Calendly.initInlineWidget({
-    url: CALENDLY_URL + (CALENDLY_URL.includes('?') ? '&' : '?') + 'hide_gdpr_banner=1&background_color=232e29&text_color=f3f4f1&primary_color=7bc596',
+    url: CALENDLY_URL + (CALENDLY_URL.includes('?') ? '&' : '?') + 'hide_gdpr_banner=1&background_color=1a1a25&text_color=f4f3fa&primary_color=74a3ff',
     parentElement: box,
     prefill: {
       name: S.name, email: S.email,
