@@ -60,7 +60,7 @@ function render() {
     });
   } else if (S.step === 4) {
     app.innerHTML = header('Your details', true) + `
-      <p class="q" style="margin-bottom:8px">Where should I send the invite?</p>
+      <p class="q" style="margin-bottom:8px">Where should we send the invite?</p>
       <p class="sub">Used for your booking only.</p>
       <form class="fields" novalidate>
         <label>Full name<input name="name" autocomplete="name" placeholder="Jane Smith" value="${esc(S.name)}"></label>
@@ -92,7 +92,7 @@ function render() {
     app.innerHTML = header('Result', false) + `
       <div class="end">
         <p class="big">Thanks, ${esc(first())}. It's a bit early for a call.</p>
-        <p class="sub" style="max-width:440px">One-to-one works best once your offer has paying clients and you're ready to move. Until then, I post breakdowns of offer economics, funnels and AI systems every week. Start there, and apply again when the timing's right.</p>
+        <p class="sub" style="max-width:440px">One-to-one works best once your offer has paying clients and you're ready to move. Until then, we post breakdowns of offer economics, funnels and AI systems every week. Start there, and apply again when the timing's right.</p>
         <a class="btn-ghost" href="${INSTAGRAM_URL}" target="_blank" rel="noopener">Follow on Instagram ↗</a>
       </div>`;
   }
